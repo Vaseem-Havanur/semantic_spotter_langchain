@@ -1,0 +1,12 @@
+# Versions below match the Python 3.15.2 environment reviewed for this notebook.
+# LangChain 1.x split legacy retriever/cache APIs into langchain-classic.
+langchain==1.5.2
+langchain-core==1.9.2
+langchain-classic==1.1.0
+langchain-community==0.4.2
+langchain-openai==1.8.7
+langchain-text-splitters==1.2.0
+faiss-cpu==1.15.1
+sentence-transformers==6.3.0
+pypdf==7.3.0
+ipykernel==7.4.0
